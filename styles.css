@@ -1,0 +1,198 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#ffdde1,#ee9ca7);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card, #quiz {
+  background: rgba(255,255,255,0.95);
+  padding: 25px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 450px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,.2);
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 20px;
+  background: #e63946;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #d62839;
+}
+
+.error {
+  color: #e63946;
+}
+
+.hidden {
+  display: none;
+}
+
+.foto {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.opcion {
+  display: block;
+  margin: 6px 0;
+  background: #ffd6dc;
+}
+
+.final {
+  text-align: center;
+}
+
+.galeria img {
+  width: 150px;
+  margin: 10px;
+  border-radius: 15px;
+  animation: fade 4s infinite alternate;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.card, #quiz, .final {
+  animation: aparecer 0.8s ease-out;
+}
+.heart {
+  position: fixed;
+  bottom: -20px;
+  font-size: 20px;
+  animation: flotar 6s linear infinite;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+@keyframes flotar {
+  from {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-110vh) scale(1.5);
+    opacity: 0;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  padding: 10px;
+}
+
+.foto {
+  max-height: 60vh;
+  object-fit: cover;
+}
+
+button {
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  button {
+    width: auto;
+  }
+
+  .galeria img {
+    width: 200px;
+  }
+}
+#quiz {
+  transition: opacity 0.5s ease;
+}
+
+
+/* nuevooo */
+
+@media (max-width: 768px) {
+  .final-img {
+    width: 130px;
+  }
+}
+#final-feliz {
+  text-align: center;
+  margin-top: 40px;
+}
+
+#galeria {
+  display: flex;
+  overflow: hidden;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.foto {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 20px;
+  opacity: 0;
+  transform: translateX(-100px);
+  animation: entrar 1s forwards;
+}
+
+@keyframes entrar {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.final-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 999;
+}
+
+.final-img {
+  position: absolute;
+  left: -220px;
+  width: 180px;
+  border-radius: 15px;
+  opacity: 0;
+  animation: cruzar 8s linear forwards;
+}
+
+@keyframes cruzar {
+  0% { left: -220px; opacity: 0; }
+  10% { opacity: 1; }
+  100% { left: 110vw; opacity: 0; }
+}

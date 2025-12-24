@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Solo para mi Abi ❤️</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<audio id="bgMusic" autoplay></audio>
+
+
+
+<div id="login" class="card">
+  <h1>A por un 2026 junto a ti... 💖</h1>
+
+  <input id="nombre" placeholder="Tu nombre">
+  <input id="signo" placeholder="Tu signo">
+  <input id="cumple" type="date">
+  <input id="novio" placeholder="¿Quién es tu novio?">
+
+  <button onclick="verificarAcceso()">Entrar</button>
+  <p id="error" class="error"></p>
+</div>
+
+<div id="quiz" class="hidden">
+  <img id="imagen" class="foto">
+  <h2 id="pregunta"></h2>
+  <div id="opciones"></div>
+  <p id="mensaje"></p>
+  <button id="siguiente" class="hidden" onclick="siguientePregunta()">Sig. pregunta</button>
+</div>
+
+<div id="finalFeliz" class="hidden final">
+  <h1>
+    Final feliz ❤️ <br>
+    Feliz Navidad, Feliz Año Nuevo y gracias por aceptar ser mi novia ❤️
+  </h1>
+  <div id="galeria" class="final-container"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
